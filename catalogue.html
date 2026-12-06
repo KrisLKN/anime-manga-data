@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catalogue | Anime et manga en chiffres</title>
+<meta name="description" content="Chercher un anime ou un manga parmi les œuvres les plus suivies : popularité, note, favoris, studio, année.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="nav"><nav class="in" aria-label="Pages du site"><a class="brand" href="index.html">Anime &amp; manga data</a><a class="l" href="index.html">Marché</a><a class="l" href="catalogue.html" aria-current="page">Catalogue</a><a class="l" href="cartes.html">Cartes</a><a class="l" href="classements.html">Classements</a><a class="l" href="studios.html">Studios</a><a class="l" href="sources.html">Sources</a></nav></header>
+<main>
+<section class="blk dark hero"><div class="in">
+  <p class="eyebrow"><span>Catalogue</span><span data-maj></span></p>
+  <h1 class="small">Chercher<br><em>une œuvre.</em></h1>
+  <p class="lead">Les <span id="count"></span> anime et mangas les plus suivis, relevés chaque jour. Chaque œuvre a sa fiche : synopsis, chiffres par source, classements, carte du monde.</p>
+  <form id="search" role="search" autocomplete="off">
+    <label class="vh" for="q">Titre de l’œuvre</label>
+    <input id="q" type="search" placeholder="Titre d’un anime ou d’un manga" autocomplete="off" spellcheck="false">
+    <button class="btn" type="submit">Ouvrir la fiche</button>
+  </form>
+  <ul id="sugg" aria-label="Suggestions"></ul>
+</div></section>
+<section class="blk cream"><div class="in">
+  <h2>Les plus<br>suivies</h2>
+  <p class="sub">Classées par nombre d’utilisateurs qui les ont ajoutées à leur liste sur AniList.</p>
+  <div class="tabs" role="group" aria-label="Filtrer le catalogue"><button type="button" data-type="anime">Anime</button><button type="button" data-type="manga">Mangas</button><button type="button" data-type="tout">Tout</button></div>
+  <div class="card scroll">
+    <table id="tb-oeuvres"><thead><tr><th class="n">#</th><th>Œuvre</th><th>Format et année</th><th class="n">Utilisateurs AniList</th><th class="n">Utilisateurs Kitsu</th><th class="n">Favoris</th><th class="n">Note sur 10</th></tr></thead><tbody></tbody></table>
+    <p style="margin-top:14px"><button class="btn" id="more" type="button">Afficher 50 œuvres de plus</button></p>
+  </div>
+  <p class="credit">Lecture : le rang est celui de l’œuvre dans sa catégorie, anime ou manga. Les chiffres Kitsu ne sont relevés que pour les œuvres retrouvées sous le même titre. Affiches fournies par AniList.</p>
+</div></section>
+<footer class="blk dark"><div class="in"><p><span data-maj></span> · chiffres de marché mis à jour à chaque publication des rapports.</p>Site indépendant, sans lien avec les plateformes et les éditeurs cités. Sources : <a href="https://aja.gr.jp/english/japan-anime-data">Association of Japanese Animations</a> · <a href="https://www.sony.com/en/SonyInfo/IR/">Sony, résultats annuels</a> · <a href="https://www.sne.fr/">SNE et GfK, marché de la bande dessinée</a> · <a href="https://anilist.co/">AniList</a> · <a href="https://kitsu.io/">Kitsu</a> · <a href="https://myanimelist.net/">MyAnimeList via Jikan</a> · <a href="https://www.netflix.com/tudum/top10">Netflix Top 10</a> · <a href="https://www.wikipedia.org/">Wikipédia</a>.</div></footer>
+</main>
+<script src="data.js"></script>
+<script src="data/live/live.js"></script>
+<script src="assets/en.js"></script>
+<script src="assets/i18n.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

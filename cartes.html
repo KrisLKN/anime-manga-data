@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cartes | Anime et manga en chiffres</title>
+<meta name="description" content="Cartes du monde de l’anime : où chaque œuvre entre dans le Top 10 de Netflix et quels pays regardent le plus d’anime.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="nav"><nav class="in" aria-label="Pages du site"><a class="brand" href="index.html">Anime &amp; manga data</a><a class="l" href="index.html">Marché</a><a class="l" href="catalogue.html">Catalogue</a><a class="l" href="cartes.html" aria-current="page">Cartes</a><a class="l" href="classements.html">Classements</a><a class="l" href="studios.html">Studios</a><a class="l" href="sources.html">Sources</a></nav></header>
+<main>
+<section class="blk cream hero"><div class="in">
+  <p class="eyebrow"><span>Netflix Top 10</span><span>Pays par pays</span><span data-maj></span></p>
+  <h1 class="small">Où le monde<br><em>regarde.</em></h1>
+  <p class="lead">Ce que chaque pays regarde, et où chaque anime trouve son public. Les cartes s’appuient sur les Top 10 hebdomadaires publiés par Netflix depuis juillet 2021.</p>
+  <div class="grid kpis" id="geo-kpis"></div>
+</div></section>
+<section class="blk dark"><div class="in">
+  <h2>Un anime,<br>pays par pays</h2>
+  <p class="sub">Cherchez un anime pour voir où il s’est classé.</p>
+  <form id="gsearch" role="search" autocomplete="off">
+    <label class="vh" for="gq">Titre de l’anime</label>
+    <input id="gq" type="search" placeholder="Titre d’un anime" autocomplete="off" spellcheck="false">
+    <button class="btn" type="submit">Voir sa carte</button>
+  </form>
+  <ul id="gsugg" aria-label="Suggestions"></ul>
+  <p id="ga-name"></p>
+  <div class="grid kpis" id="ga-cards" style="margin-top:16px"></div>
+  <div class="tabs" role="group" aria-label="Choisir la mesure affichée sur la carte" id="ga-tabs"><button type="button" data-geo="cumul">Semaines dans le Top 10</button><button type="button" data-geo="rang">Rang cette semaine</button></div>
+  <div class="mapgrid">
+    <div class="card"><h3>Carte du monde</h3><p class="sub">Un carré par pays : plus il est foncé, plus l’œuvre y a été classée longtemps.</p><div id="ga-map"></div></div>
+    <div class="card"><h3>Ses dix premiers pays</h3><p class="sub">Selon la mesure choisie.</p><div class="chart" id="ga-top"></div></div>
+  </div>
+  <p class="credit" id="ga-note"></p>
+</div></section>
+<section class="blk mint"><div class="in">
+  <h2>Pays<br>par pays</h2>
+  <p class="sub">Part des places du Top 10 Netflix occupées par des anime dans chaque pays, films et séries confondus.</p>
+  <div class="mapgrid">
+    <div class="card"><h3>Carte du monde</h3><p class="sub">Un carré par pays : plus il est foncé, plus les anime y pèsent. Cliquez sur un pays.</p><div id="pm-map"></div></div>
+    <div class="card"><h3 id="pm-title"></h3><p class="sub" id="pm-date"></p><h3 style="font-size:14px;margin-bottom:8px">Ses anime restés le plus longtemps classés</h3><div class="chart" id="pm-arts"></div></div>
+  </div>
+  <div class="card scroll" style="margin-top:14px"><h3>Les anime classés cette semaine dans ce pays</h3>
+    <table id="tb-pm"><thead><tr><th class="n">Rang</th><th>Anime</th><th>Catégorie</th><th class="n">Semaines dans le Top 10</th></tr></thead><tbody></tbody></table>
+    <p class="sub" id="pm-vide" hidden>Aucun anime dans le Top 10 de ce pays cette semaine.</p>
+  </div>
+</div></section>
+<section class="blk cream"><div class="in">
+  <h2>Les plus<br>internationaux</h2>
+  <p class="sub">Les anime entrés dans le Top 10 Netflix du plus grand nombre de pays.</p>
+  <div class="card scroll">
+    <table id="tb-inter"><thead><tr><th class="n">#</th><th>Anime</th><th class="n">Pays</th><th class="n">Semaines cumulées</th><th class="n">Pays cette semaine</th><th>Premier pays</th></tr></thead><tbody></tbody></table>
+  </div>
+</div></section>
+<section class="blk dark"><div class="in">
+  <h2>Le palmarès<br>des pays</h2>
+  <p class="sub">Tous les pays suivis, de celui où les anime pèsent le plus dans le Top 10 à celui où ils pèsent le moins.</p>
+  <div class="card scroll">
+    <table id="tb-pays"><thead><tr><th class="n">#</th><th>Pays</th><th class="n">Part des anime</th><th class="n">Places obtenues</th><th class="n">Classés cette semaine</th><th>Premier anime de la semaine</th></tr></thead><tbody></tbody></table>
+  </div>
+  <p class="credit">Lecture : Netflix publie chaque semaine dix films et dix séries par pays. Seuls les anime du catalogue de ce site sont repérés, par leur titre. Une œuvre absente de Netflix dans un pays ne peut pas y être classée : ces cartes mesurent la présence sur Netflix, pas l’audience totale d’une œuvre. Les pays en gris ne sont pas publiés par Netflix.</p>
+</div></section>
+<footer class="blk dark"><div class="in"><p><span data-maj></span> · chiffres de marché mis à jour à chaque publication des rapports.</p>Site indépendant, sans lien avec les plateformes et les éditeurs cités. Sources : <a href="https://aja.gr.jp/english/japan-anime-data">Association of Japanese Animations</a> · <a href="https://www.sony.com/en/SonyInfo/IR/">Sony, résultats annuels</a> · <a href="https://www.sne.fr/">SNE et GfK, marché de la bande dessinée</a> · <a href="https://anilist.co/">AniList</a> · <a href="https://kitsu.io/">Kitsu</a> · <a href="https://myanimelist.net/">MyAnimeList via Jikan</a> · <a href="https://www.netflix.com/tudum/top10">Netflix Top 10</a> · <a href="https://www.wikipedia.org/">Wikipédia</a>.</div></footer>
+</main>
+<script src="data.js"></script>
+<script src="data/live/live.js"></script>
+<script src="data/live/geo.js"></script>
+<script src="assets/en.js"></script>
+<script src="assets/i18n.js"></script>
+<script src="assets/app.js"></script>
+<script src="assets/carte.js"></script>
+</body>
+</html>

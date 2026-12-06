@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Classements | Anime et manga en chiffres</title>
+<meta name="description" content="Classements anime et manga du jour : tendances, saison en cours, films, mangas en cours de parution, œuvres les mieux notées.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="nav"><nav class="in" aria-label="Pages du site"><a class="brand" href="index.html">Anime &amp; manga data</a><a class="l" href="index.html">Marché</a><a class="l" href="catalogue.html">Catalogue</a><a class="l" href="cartes.html">Cartes</a><a class="l" href="classements.html" aria-current="page">Classements</a><a class="l" href="studios.html">Studios</a><a class="l" href="sources.html">Sources</a></nav></header>
+<main>
+<section class="blk mint hero"><div class="in">
+  <p class="eyebrow"><span>Classements</span><span data-maj></span></p>
+  <h1 class="small">Qui monte,<br><em>qui domine.</em></h1>
+  <p class="lead">Six classements relus chaque jour, avec le mouvement de chaque œuvre depuis le relevé précédent.</p>
+</div></section>
+<section class="blk dark"><div class="in">
+  <h2>Les classements<br>du jour</h2>
+  <div class="tabs" role="group" aria-label="Choisir un classement"><button type="button" data-chart="tendances_anime">Anime en tendance</button><button type="button" data-chart="saison">Saison en cours</button><button type="button" data-chart="films">Films</button><button type="button" data-chart="notes">Mieux notés</button><button type="button" data-chart="tendances_manga">Mangas en tendance</button><button type="button" data-chart="mangas_en_cours">Mangas en cours</button></div>
+  <p class="sub" id="chart-date"></p>
+  <div class="grid kpis" id="c-cards" style="margin-top:0"></div>
+  <div class="card scroll" style="margin-top:14px">
+    <table id="tb-chart"><thead><tr><th class="n">#</th><th class="n">Mouvement</th><th>Œuvre</th><th>Studio ou format</th><th class="n">Note sur 10</th><th class="n">Utilisateurs</th><th class="n">Tendance</th></tr></thead><tbody></tbody></table>
+  </div>
+  <p class="credit">Lecture : la tendance est l’indice d’activité récente calculé par AniList. Le mouvement compare le rang du jour à celui du relevé précédent.</p>
+</div></section>
+<section class="blk cream"><div class="in">
+  <h2>Les 50 de<br>tous les temps</h2>
+  <p class="sub">Les œuvres les plus ajoutées aux listes des utilisateurs d’AniList depuis l’ouverture du site.</p>
+  <div class="grid two">
+    <div class="card scroll"><h3>Anime</h3><table id="tb-alltime-a"><thead><tr><th class="n">#</th><th>Anime</th><th>Studio</th><th class="n">Utilisateurs</th><th class="n">Note</th></tr></thead><tbody></tbody></table></div>
+    <div class="card scroll"><h3>Mangas</h3><table id="tb-alltime-m"><thead><tr><th class="n">#</th><th>Manga</th><th>Format</th><th class="n">Utilisateurs</th><th class="n">Note</th></tr></thead><tbody></tbody></table></div>
+  </div>
+</div></section>
+<footer class="blk dark"><div class="in"><p><span data-maj></span> · chiffres de marché mis à jour à chaque publication des rapports.</p>Site indépendant, sans lien avec les plateformes et les éditeurs cités. Sources : <a href="https://aja.gr.jp/english/japan-anime-data">Association of Japanese Animations</a> · <a href="https://www.sony.com/en/SonyInfo/IR/">Sony, résultats annuels</a> · <a href="https://www.sne.fr/">SNE et GfK, marché de la bande dessinée</a> · <a href="https://anilist.co/">AniList</a> · <a href="https://kitsu.io/">Kitsu</a> · <a href="https://myanimelist.net/">MyAnimeList via Jikan</a> · <a href="https://www.netflix.com/tudum/top10">Netflix Top 10</a> · <a href="https://www.wikipedia.org/">Wikipédia</a>.</div></footer>
+</main>
+<script src="data.js"></script>
+<script src="data/live/live.js"></script>
+<script src="assets/en.js"></script>
+<script src="assets/i18n.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
