@@ -3,6 +3,9 @@ window.AM_EN = {
   // ----- Commun -----
   "Anime et manga en chiffres": "Anime and manga in numbers",
   "Pages du site": "Site pages",
+  "Défiler pour découvrir": "Scroll to discover", "Mode sombre": "Dark mode", "Anime & manga data, accueil": "Anime & manga data, home",
+  "En tendance aujourd’hui sur AniList": "Trending today on AniList", "Glisser pour faire tourner": "Drag to spin", "Anime en tendance aujourd’hui": "Anime trending today",
+  "Le marché<br>en une phrase": "The market<br>in one sentence",
   "Marché": "Market", "Catalogue": "Catalogue", "Cartes": "Maps", "Classements": "Charts", "Studios": "Studios", "Sources": "Sources",
   "Mangas": "Manga", "Œuvre": "Title", "Pays": "Countries", "Rang": "Rank", "Note": "Score", "Tendance": "Trending", "Utilisateurs": "Users", "Favoris": "Favourites", "Catégorie": "Category",
   "Données mises à jour le {0}": "Data updated on {0}", "Données indisponibles": "Data unavailable",
@@ -160,7 +163,7 @@ window.AM_EN = {
   "Fiche d’un anime ou d’un manga : synopsis, chiffres cumulés par source, notes, classements, personnages, franchise et carte du monde.": "Page of an anime or a manga: synopsis, cumulative figures by source, scores, rankings, characters, franchise and world map.",
   "Aucune œuvre sélectionnée. <a href=\"catalogue.html\">Chercher une œuvre</a>": "No title selected. <a href=\"catalogue.html\">Find a title</a>",
   "Chargement de la fiche.": "Loading the page.",
-  "← Tout le catalogue": "← Full catalogue",
+  "Retour au catalogue": "Back to the catalogue",
   "Fiche d’identité": "Fact sheet", "Chiffres cumulés, source par source": "Cumulative figures, source by source", "Ouvrir sur :": "Open on:",
   "Ce qu’en pense<br>le public": "What the audience<br>thinks",
   "Répartition des notes et des listes des utilisateurs d’AniList.": "Breakdown of AniList users' scores and lists.",

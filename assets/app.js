@@ -145,15 +145,14 @@
     format: format, statut: statut, genre: genre, note: note, drawBars: drawBars, drawH: drawH, longDate: longDate, redraws: redraws, T: T, lang: I.lang, loc: LOC, tooltip: tooltip, parse: parse, CDN: CDN };
 
   document.querySelectorAll('[data-maj]').forEach(function (e) { e.textContent = LIVE ? T('Données mises à jour le {0}', longDate(LIVE.maj)) : T('Données indisponibles'); });
-  document.querySelectorAll('.hero > .in').forEach(function (e) { var s2 = h('div', { class: 'swoosh', 'aria-hidden': 'true' }); s2.appendChild(h('i')); s2.appendChild(h('i')); s2.appendChild(h('i')); e.parentNode.insertBefore(s2, e); });
 
   var anime = O.filter(function (o) { return o[1] === 'A'; }), manga = O.filter(function (o) { return o[1] === 'M'; });
   var strip = el('strip');
   if (strip && LIVE) {
-    var row = h('div', { class: 'row' }), list = LIVE.classements.tendances_anime.liste.slice(0, 16);
-    list.concat(list).forEach(function (o, i) {
-      var l = h('a', { href: lien(o) }); if (i >= list.length) { l.setAttribute('aria-hidden', 'true'); l.setAttribute('tabindex', '-1'); }
-      l.appendChild(poster(o[13], titre(o), 104)); l.appendChild(h('b', {}, titre(o))); l.appendChild(h('small', {}, T('{0} utilisateurs', big(o[5])))); row.appendChild(l);
+    var row = h('div', { class: 'row' }), list = LIVE.classements.tendances_anime.liste.slice(0, 18);
+    list.forEach(function (o) {
+      var l = h('a', { href: lien(o), 'data-tag': titre(o), 'data-sub': T('{0} utilisateurs', big(o[5])), 'aria-label': titre(o), draggable: 'false' });
+      l.appendChild(poster(o[13], titre(o), 104)); row.appendChild(l);
     });
     strip.appendChild(row);
   }

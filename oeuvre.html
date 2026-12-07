@@ -6,15 +6,20 @@
 <title>Fiche œuvre | Anime et manga en chiffres</title>
 <meta name="description" content="Fiche d’un anime ou d’un manga : synopsis, chiffres cumulés par source, notes, classements, personnages, franchise et carte du monde.">
 <link rel="stylesheet" href="assets/style.css">
+<script>try{var r=document.documentElement;if(localStorage.getItem('theme')==='sombre')r.classList.add('is-dark');if(sessionStorage.getItem('vu'))r.classList.add('no-loader');}catch(e){}</script>
+<style>.no-loader .loader{display:none}</style>
+<noscript><style>.loader{display:none}</style></noscript>
 </head>
 <body>
-<header class="nav"><nav class="in" aria-label="Pages du site"><a class="brand" href="index.html">Anime &amp; manga data</a><a class="l" href="index.html">Marché</a><a class="l" href="catalogue.html" aria-current="page">Catalogue</a><a class="l" href="cartes.html">Cartes</a><a class="l" href="classements.html">Classements</a><a class="l" href="studios.html">Studios</a><a class="l" href="sources.html">Sources</a></nav></header>
+<div class="loader" aria-hidden="true"><svg viewBox="0 0 68 28" fill="currentColor" aria-hidden="true"><path d="M0 28 14 0h10L10 28zM20 28 34 0h10L30 28zM40 28 54 0h14L54 28z"/></svg></div>
+<header class="nav"><div class="nav-left"><a class="brand" href="index.html" aria-label="Anime &amp; manga data, accueil"><svg viewBox="0 0 68 28" fill="currentColor" aria-hidden="true"><path d="M0 28 14 0h10L10 28zM20 28 34 0h10L30 28zM40 28 54 0h14L54 28z"/></svg><span>Anime &amp; manga data</span></a><div class="clocks" aria-hidden="true"><p class="clock"><span class="grey">Paris (FR)</span><span data-tz="Europe/Paris">--:--</span></p><p class="clock"><span class="grey">Tokyo (JP)</span><span data-tz="Asia/Tokyo">--:--</span></p></div></div><nav class="in" aria-label="Pages du site"><a class="l" href="index.html">Marché</a><a class="l" href="catalogue.html" aria-current="page">Catalogue</a><a class="l" href="cartes.html">Cartes</a><a class="l" href="classements.html">Classements</a><a class="l" href="studios.html">Studios</a><a class="l" href="sources.html">Sources</a></nav></header>
+<div class="edge edge-top" aria-hidden="true"><i></i><i></i><i></i></div><div class="edge edge-bottom" aria-hidden="true"><i></i><i></i><i></i></div>
 <main>
 <section class="blk dark hero"><div class="in">
   <p class="lead" id="o-empty" hidden>Aucune œuvre sélectionnée. <a href="catalogue.html">Chercher une œuvre</a></p>
   <p class="lead" id="o-load">Chargement de la fiche.</p>
   <div id="o-head" hidden>
-    <p><a href="catalogue.html">← Tout le catalogue</a></p>
+    <p><a href="catalogue.html">Retour au catalogue</a></p>
     <div class="arthead"><div id="a-photo"></div><div><p class="eyebrow"><span id="o-rank"></span><span id="o-format"></span><span id="o-statut"></span></p><h1 class="small" id="o-title"></h1><p class="sub" id="o-alt"></p><ul class="chips" id="o-genres"></ul></div></div>
     <p class="lead" id="o-syn" hidden></p>
     <p class="credit" id="o-syn-src" hidden></p>
@@ -27,17 +32,17 @@
   </div>
 </div></section>
 <section class="blk mint" id="sec-public" hidden><div class="in">
-  <h2>Ce qu’en pense<br>le public</h2>
-  <p class="sub">Répartition des notes et des listes des utilisateurs d’AniList.</p>
+  <header class="sh"><h2>Ce qu’en pense<br>le public</h2>
+  <p class="sub">Répartition des notes et des listes des utilisateurs d’AniList.</p></header><div class="sc">
   <div class="grid two">
     <div class="card"><h3>Répartition des notes</h3><p class="sub">Nombre d’utilisateurs par note, de 1 à 10.</p><div class="chart" id="ch-notes"></div></div>
     <div class="card"><h3>Où en sont les utilisateurs</h3><p class="sub">Statut de l’œuvre dans leur liste.</p><div class="chart" id="ch-statuts"></div></div>
   </div>
   <div id="o-rangs-box" hidden><h3 style="margin-top:28px">Ses classements</h3><ul class="chips" id="o-rangs"></ul></div>
-</div></section>
+</div></div></section>
 <section class="blk cream" id="sec-geo" hidden><div class="in">
-  <h2>Dans<br>le monde</h2>
-  <p class="sub">Présence de l’œuvre dans le Top 10 hebdomadaire de Netflix, pays par pays.</p>
+  <header class="sh"><h2>Dans<br>le monde</h2>
+  <p class="sub">Présence de l’œuvre dans le Top 10 hebdomadaire de Netflix, pays par pays.</p></header><div class="sc">
   <div class="grid kpis" id="go-cards" style="margin-top:16px"></div>
   <div class="tabs" role="group" aria-label="Choisir la mesure affichée sur la carte" id="go-tabs"><button type="button" data-geo="cumul">Semaines dans le Top 10</button><button type="button" data-geo="rang">Rang cette semaine</button></div>
   <div class="mapgrid">
@@ -45,29 +50,30 @@
     <div class="card"><h3>Ses dix premiers pays</h3><p class="sub">Selon la mesure choisie.</p><div class="chart" id="go-top"></div></div>
   </div>
   <p class="credit" id="go-note"></p>
-</div></section>
+</div></div></section>
 <section class="blk dark" id="sec-persos" hidden><div class="in">
-  <h2>Personnages<br>principaux</h2>
-  <p class="sub">Classés par nombre de favoris sur AniList.</p>
+  <header class="sh"><h2>Personnages<br>principaux</h2>
+  <p class="sub">Classés par nombre de favoris sur AniList.</p></header><div class="sc">
   <div class="discs posters" id="o-persos"></div>
-</div></section>
+</div></div></section>
 <section class="blk mint" id="sec-rel" hidden><div class="in">
-  <h2>La franchise</h2>
-  <p class="sub">Œuvre d’origine, suites, films et adaptations liés.</p>
+  <header class="sh"><h2>La franchise</h2>
+  <p class="sub">Œuvre d’origine, suites, films et adaptations liés.</p></header><div class="sc">
   <div class="discs posters" id="o-rel"></div>
-</div></section>
+</div></div></section>
 <section class="blk cream" id="sec-reco" hidden><div class="in">
-  <h2>À voir<br>ensuite</h2>
-  <p class="sub">Les œuvres que les utilisateurs d’AniList recommandent le plus à ceux qui ont aimé celle-ci.</p>
+  <header class="sh"><h2>À voir<br>ensuite</h2>
+  <p class="sub">Les œuvres que les utilisateurs d’AniList recommandent le plus à ceux qui ont aimé celle-ci.</p></header><div class="sc">
   <div class="discs posters" id="o-reco"></div>
-</div></section>
+</div></div></section>
 <section class="blk dark" id="sec-ou" hidden><div class="in">
-  <h2>Où la<br>regarder</h2>
-  <p class="sub">Plateformes et sites officiels recensés par AniList. La disponibilité dépend du pays.</p>
+  <header class="sh"><h2>Où la<br>regarder</h2>
+  <p class="sub">Plateformes et sites officiels recensés par AniList. La disponibilité dépend du pays.</p></header><div class="sc">
   <p class="extlinks" id="o-ou"></p>
-</div></section>
+</div></div></section>
 <footer class="blk dark"><div class="in"><p><span data-maj></span> · chiffres de marché mis à jour à chaque publication des rapports.</p>Site indépendant, sans lien avec les plateformes et les éditeurs cités. Sources : <a href="https://aja.gr.jp/english/japan-anime-data">Association of Japanese Animations</a> · <a href="https://www.sony.com/en/SonyInfo/IR/">Sony, résultats annuels</a> · <a href="https://www.sne.fr/">SNE et GfK, marché de la bande dessinée</a> · <a href="https://anilist.co/">AniList</a> · <a href="https://kitsu.io/">Kitsu</a> · <a href="https://myanimelist.net/">MyAnimeList via Jikan</a> · <a href="https://www.netflix.com/tudum/top10">Netflix Top 10</a> · <a href="https://www.wikipedia.org/">Wikipédia</a>.</div></footer>
 </main>
+<div class="foot"><p class="grey">2026 © Anime &amp; manga data</p><p class="grey hint">Défiler pour découvrir</p><button class="switch" type="button" role="switch" aria-checked="false" aria-label="Mode sombre"><i></i></button></div>
 <script src="data.js"></script>
 <script src="data/live/live.js"></script>
 <script src="data/live/geo.js"></script>
@@ -76,5 +82,6 @@
 <script src="assets/app.js"></script>
 <script src="assets/carte.js"></script>
 <script src="assets/oeuvre.js"></script>
+<script src="assets/ui.js"></script>
 </body>
 </html>

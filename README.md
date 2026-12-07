@@ -4,7 +4,9 @@
 
 Un tableau de bord gratuit, bilingue et mis à jour chaque jour sur le marché de l'anime et du manga : revenus mondiaux, œuvres les plus suivies, classements du jour, studios, et cartes du monde de la présence des anime dans les Top 10 de Netflix.
 
-Site statique, sans dépendance, sans compte ni clé d'accès. Les graphiques et les cartes sont dessinés à la main en SVG et en HTML.
+Site statique, sans dépendance, sans compte ni clé d'accès, hébergé tel quel sur GitHub Pages. Les graphiques, les cartes et la galerie tournante de l'accueil sont écrits à la main en SVG, HTML et CSS.
+
+Habillage : un seul fond blanc, une typographie minuscule en capitales, une interface fixée aux quatre coins de l'écran (horloges de Paris et de Tokyo, menu, bascule clair ou sombre), un flou progressif en haut et en bas, et une page Sources dans un monde rose à part.
 
 ## Ce que le site permet
 
@@ -67,7 +69,7 @@ Puis ouvrir http://localhost:5192.
 ## Structure
 
 ```
-assets/      style, script commun, fiche œuvre, cartes, langue, dictionnaire anglais
+assets/      style, script commun, habillage (ui.js), fiche œuvre, cartes, langue, dictionnaire anglais
 data/        chiffres de marché en CSV et relevés quotidiens (data/live)
 scripts/     collecte quotidienne
 *.html       les sept pages du site

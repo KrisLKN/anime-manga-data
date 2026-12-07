@@ -6,58 +6,69 @@
 <title>Le marché | Anime et manga en chiffres</title>
 <meta name="description" content="Le marché mondial de l’anime et du manga en chiffres : revenus, plateformes, œuvres les plus suivies, cartes par pays. Données relues chaque jour.">
 <link rel="stylesheet" href="assets/style.css">
+<script>try{var r=document.documentElement;if(localStorage.getItem('theme')==='sombre')r.classList.add('is-dark');if(sessionStorage.getItem('vu'))r.classList.add('no-loader');}catch(e){}</script>
+<style>.no-loader .loader{display:none}</style>
+<noscript><style>.loader{display:none}</style></noscript>
 </head>
 <body>
-<header class="nav"><nav class="in" aria-label="Pages du site"><a class="brand" href="index.html">Anime &amp; manga data</a><a class="l" href="index.html" aria-current="page">Marché</a><a class="l" href="catalogue.html">Catalogue</a><a class="l" href="cartes.html">Cartes</a><a class="l" href="classements.html">Classements</a><a class="l" href="studios.html">Studios</a><a class="l" href="sources.html">Sources</a></nav></header>
+<div class="loader" aria-hidden="true"><svg viewBox="0 0 68 28" fill="currentColor" aria-hidden="true"><path d="M0 28 14 0h10L10 28zM20 28 34 0h10L30 28zM40 28 54 0h14L54 28z"/></svg></div>
+<header class="nav"><div class="nav-left"><a class="brand" href="index.html" aria-label="Anime &amp; manga data, accueil"><svg viewBox="0 0 68 28" fill="currentColor" aria-hidden="true"><path d="M0 28 14 0h10L10 28zM20 28 34 0h10L30 28zM40 28 54 0h14L54 28z"/></svg><span>Anime &amp; manga data</span></a><div class="clocks" aria-hidden="true"><p class="clock"><span class="grey">Paris (FR)</span><span data-tz="Europe/Paris">--:--</span></p><p class="clock"><span class="grey">Tokyo (JP)</span><span data-tz="Asia/Tokyo">--:--</span></p></div></div><nav class="in" aria-label="Pages du site"><a class="l" href="index.html" aria-current="page">Marché</a><a class="l" href="catalogue.html">Catalogue</a><a class="l" href="cartes.html">Cartes</a><a class="l" href="classements.html">Classements</a><a class="l" href="studios.html">Studios</a><a class="l" href="sources.html">Sources</a></nav></header>
+<div class="edge edge-top" aria-hidden="true"><i></i><i></i><i></i></div><div class="edge edge-bottom" aria-hidden="true"><i></i><i></i><i></i></div>
 <main>
-<section class="blk cream hero"><div class="in">
-  <p class="eyebrow"><span>Anime</span><span>Manga</span><span data-maj></span></p>
-  <h1>L’anime<br><em>en chiffres.</em></h1>
-  <p class="lead" id="lead"></p>
+<section class="blk hero stage"><div class="in"><div class="stage-grid">
+  <div class="stage-left">
+    <p class="eyebrow"><span>Anime</span><span>Manga</span><span data-maj></span></p>
+    <h1>L’anime<br><em>en chiffres.</em></h1>
+  </div>
+  <div class="stage-mid">
+    <div class="ring strip" id="strip" tabindex="0" role="group" aria-label="Anime en tendance aujourd’hui"></div>
+    <p class="ring-cap"></p>
+    <p class="eyebrow" style="justify-content:center;margin-top:10px"><span>En tendance aujourd’hui sur AniList</span><span>Glisser pour faire tourner</span></p>
+  </div>
   <div class="grid kpis" id="gkpis"></div>
-  <p style="margin-top:26px"><a class="btn" href="catalogue.html">Chercher une œuvre</a></p>
-</div></section>
-<section class="blk dark"><div class="in">
-  <h2>En tendance<br>aujourd’hui</h2>
-  <p class="sub">Les anime dont l’activité monte le plus vite sur AniList. Cliquez sur une affiche pour ouvrir sa fiche.</p>
-  <div class="strip" id="strip"></div>
-</div></section>
+</div></div></section>
+<section class="blk"><div class="in">
+  <header class="sh"><h2>Le marché<br>en une phrase</h2>
+  </header><div class="sc"><p class="lead" id="lead"></p>
+  <p style="margin-top:28px"><a class="btn" href="catalogue.html">Chercher une œuvre</a></p>
+</div></div></section>
 <section class="blk mint"><div class="in">
-  <h2>Un marché porté<br>par l’étranger</h2>
-  <p class="sub">Revenus de l’animation japonaise par année, en milliards de yens. Depuis 2023, le reste du monde pèse plus lourd que le Japon.</p>
+  <header class="sh"><h2>Un marché porté<br>par l’étranger</h2>
+  <p class="sub">Revenus de l’animation japonaise par année, en milliards de yens. Depuis 2023, le reste du monde pèse plus lourd que le Japon.</p></header><div class="sc">
   <div class="card"><div class="chart" id="ch-marche"></div></div>
   <p class="credit">Source : Association of Japanese Animations, Anime Industry Report. Marché au sens large : diffusion, cinéma, vidéo, streaming, produits dérivés, musique, événements, ventes à l’étranger. Le chiffre 2025 est provisoire.</p>
-</div></section>
+</div></div></section>
 <section class="blk cream"><div class="in">
-  <h2>Les œuvres<br>les plus suivies</h2>
-  <p class="sub">Nombre d’utilisateurs d’AniList qui ont ajouté l’œuvre à leur liste, relevé chaque jour.</p>
+  <header class="sh"><h2>Les œuvres<br>les plus suivies</h2>
+  <p class="sub">Nombre d’utilisateurs d’AniList qui ont ajouté l’œuvre à leur liste, relevé chaque jour.</p></header><div class="sc">
   <div class="grid two">
     <div class="card"><h3>Anime</h3><div class="chart" id="ch-top-anime"></div><p style="margin-top:14px"><a class="btn" href="classements.html">Tous les classements</a></p></div>
     <div class="card"><h3>Mangas</h3><div class="chart" id="ch-top-manga"></div><p style="margin-top:14px"><a class="btn" href="catalogue.html">Tout le catalogue</a></p></div>
   </div>
-</div></section>
+</div></div></section>
 <section class="blk dark"><div class="in">
-  <h2>Où l’anime<br>s’impose</h2>
-  <p class="sub">Part des places du Top 10 hebdomadaire de Netflix occupées par des anime dans chaque pays, depuis juillet 2021.</p>
+  <header class="sh"><h2>Où l’anime<br>s’impose</h2>
+  <p class="sub">Part des places du Top 10 hebdomadaire de Netflix occupées par des anime dans chaque pays, depuis juillet 2021.</p></header><div class="sc">
   <div class="mapgrid">
     <div class="card"><h3>Carte du monde</h3><p class="sub">Un carré par pays : plus il est foncé, plus les anime y entrent dans le Top 10. Cliquez sur un pays.</p><div id="home-map"></div></div>
     <div class="card"><h3>Les dix pays les plus amateurs</h3><p class="sub">Part des places du Top 10 tenues par des anime.</p><div class="chart" id="home-top"></div><p style="margin-top:14px"><a class="btn" href="cartes.html">Toutes les cartes</a></p></div>
   </div>
-</div></section>
+</div></div></section>
 <section class="blk mint"><div class="in">
-  <h2>Les genres<br>dominants</h2>
-  <p class="sub">Part des anime les plus suivis qui relèvent de chaque genre. Une œuvre porte souvent plusieurs genres.</p>
+  <header class="sh"><h2>Les genres<br>dominants</h2>
+  <p class="sub">Part des anime les plus suivis qui relèvent de chaque genre. Une œuvre porte souvent plusieurs genres.</p></header><div class="sc">
   <div class="card"><div class="chart" id="ch-genres"></div></div>
-</div></section>
+</div></div></section>
 <section class="blk green"><div class="in">
-  <h2>La France,<br>pays du manga</h2>
-  <p class="sub">Deuxième marché du manga au monde derrière le Japon. Après le sommet de 2022, les ventes reculent mais restent bien au-dessus de leur niveau d’avant 2020.</p>
+  <header class="sh"><h2>La France,<br>pays du manga</h2>
+  <p class="sub">Deuxième marché du manga au monde derrière le Japon. Après le sommet de 2022, les ventes reculent mais restent bien au-dessus de leur niveau d’avant 2020.</p></header><div class="sc">
   <div class="grid kpis" id="fr" style="margin-top:0"></div>
   <div class="card" style="margin-top:14px"><h3>Mangas vendus en France</h3><p class="sub">En millions d’exemplaires par année.</p><div class="chart" id="ch-manga-fr"></div></div>
   <p class="credit">Sources : GfK et Syndicat national de l’édition. Les chiffres 2025 portent sur toute la bande dessinée, mangas compris : le détail du manga seul n’est pas encore publié.</p>
-</div></section>
+</div></div></section>
 <footer class="blk dark"><div class="in"><p><span data-maj></span> · chiffres de marché mis à jour à chaque publication des rapports.</p>Site indépendant, sans lien avec les plateformes et les éditeurs cités. Sources : <a href="https://aja.gr.jp/english/japan-anime-data">Association of Japanese Animations</a> · <a href="https://www.sony.com/en/SonyInfo/IR/">Sony, résultats annuels</a> · <a href="https://www.sne.fr/">SNE et GfK, marché de la bande dessinée</a> · <a href="https://anilist.co/">AniList</a> · <a href="https://kitsu.io/">Kitsu</a> · <a href="https://myanimelist.net/">MyAnimeList via Jikan</a> · <a href="https://www.netflix.com/tudum/top10">Netflix Top 10</a> · <a href="https://www.wikipedia.org/">Wikipédia</a>.</div></footer>
 </main>
+<div class="foot"><p class="grey">2026 © Anime &amp; manga data</p><p class="grey hint">Défiler pour découvrir</p><button class="switch" type="button" role="switch" aria-checked="false" aria-label="Mode sombre"><i></i></button></div>
 <script src="data.js"></script>
 <script src="data/live/live.js"></script>
 <script src="data/live/geo.js"></script>
@@ -65,5 +76,6 @@
 <script src="assets/i18n.js"></script>
 <script src="assets/app.js"></script>
 <script src="assets/carte.js"></script>
+<script src="assets/ui.js"></script>
 </body>
 </html>

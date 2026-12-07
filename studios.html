@@ -6,9 +6,14 @@
 <title>Studios | Anime et manga en chiffres</title>
 <meta name="description" content="Les studios d’animation japonais en chiffres : audience cumulée, nombre d’anime, note moyenne, œuvre phare, formats et années.">
 <link rel="stylesheet" href="assets/style.css">
+<script>try{var r=document.documentElement;if(localStorage.getItem('theme')==='sombre')r.classList.add('is-dark');if(sessionStorage.getItem('vu'))r.classList.add('no-loader');}catch(e){}</script>
+<style>.no-loader .loader{display:none}</style>
+<noscript><style>.loader{display:none}</style></noscript>
 </head>
 <body>
-<header class="nav"><nav class="in" aria-label="Pages du site"><a class="brand" href="index.html">Anime &amp; manga data</a><a class="l" href="index.html">Marché</a><a class="l" href="catalogue.html">Catalogue</a><a class="l" href="cartes.html">Cartes</a><a class="l" href="classements.html">Classements</a><a class="l" href="studios.html" aria-current="page">Studios</a><a class="l" href="sources.html">Sources</a></nav></header>
+<div class="loader" aria-hidden="true"><svg viewBox="0 0 68 28" fill="currentColor" aria-hidden="true"><path d="M0 28 14 0h10L10 28zM20 28 34 0h10L30 28zM40 28 54 0h14L54 28z"/></svg></div>
+<header class="nav"><div class="nav-left"><a class="brand" href="index.html" aria-label="Anime &amp; manga data, accueil"><svg viewBox="0 0 68 28" fill="currentColor" aria-hidden="true"><path d="M0 28 14 0h10L10 28zM20 28 34 0h10L30 28zM40 28 54 0h14L54 28z"/></svg><span>Anime &amp; manga data</span></a><div class="clocks" aria-hidden="true"><p class="clock"><span class="grey">Paris (FR)</span><span data-tz="Europe/Paris">--:--</span></p><p class="clock"><span class="grey">Tokyo (JP)</span><span data-tz="Asia/Tokyo">--:--</span></p></div></div><nav class="in" aria-label="Pages du site"><a class="l" href="index.html">Marché</a><a class="l" href="catalogue.html">Catalogue</a><a class="l" href="cartes.html">Cartes</a><a class="l" href="classements.html">Classements</a><a class="l" href="studios.html" aria-current="page">Studios</a><a class="l" href="sources.html">Sources</a></nav></header>
+<div class="edge edge-top" aria-hidden="true"><i></i><i></i><i></i></div><div class="edge edge-bottom" aria-hidden="true"><i></i><i></i><i></i></div>
 <main>
 <section class="blk cream hero"><div class="in">
   <p class="eyebrow"><span>Studios</span><span data-maj></span></p>
@@ -17,34 +22,36 @@
   <div class="grid kpis" id="st-kpis"></div>
 </div></section>
 <section class="blk dark"><div class="in">
-  <h2>Audience<br>et réputation</h2>
-  <div class="grid two">
+  <header class="sh"><h2>Audience<br>et réputation</h2>
+  </header><div class="sc"><div class="grid two">
     <div class="card"><h3>Les quinze studios les plus suivis</h3><p class="sub">Utilisateurs AniList cumulés sur tous leurs anime du classement.</p><div class="chart" id="ch-studios"></div></div>
     <div class="card"><h3>Les quinze mieux notés</h3><p class="sub">Note moyenne sur 10, studios comptant au moins huit anime.</p><div class="chart" id="ch-studios-note"></div></div>
   </div>
-</div></section>
+</div></div></section>
 <section class="blk mint"><div class="in">
-  <h2>Le tableau<br>des studios</h2>
-  <p class="sub">Les quarante studios dont les anime réunissent le plus d’utilisateurs.</p>
+  <header class="sh"><h2>Le tableau<br>des studios</h2>
+  <p class="sub">Les quarante studios dont les anime réunissent le plus d’utilisateurs.</p></header><div class="sc">
   <div class="card scroll">
     <table id="tb-studios"><thead><tr><th class="n">#</th><th>Studio</th><th class="n">Anime</th><th class="n">Note moyenne</th><th class="n">Utilisateurs cumulés</th><th>Œuvre phare</th></tr></thead><tbody></tbody></table>
   </div>
   <p class="credit">Lecture : seul le studio principal de chaque anime est retenu. Un même utilisateur est compté une fois par anime suivi.</p>
-</div></section>
+</div></div></section>
 <section class="blk cream"><div class="in">
-  <h2>Ce que le public<br>regarde et lit</h2>
-  <div class="card"><h3>Anime du classement par année de sortie</h3><p class="sub">Les sorties récentes dominent les listes des utilisateurs.</p><div class="chart" id="ch-annees"></div></div>
+  <header class="sh"><h2>Ce que le public<br>regarde et lit</h2>
+  </header><div class="sc"><div class="card"><h3>Anime du classement par année de sortie</h3><p class="sub">Les sorties récentes dominent les listes des utilisateurs.</p><div class="chart" id="ch-annees"></div></div>
   <div class="grid two" style="margin-top:14px">
     <div class="card"><h3>Formats des anime</h3><p class="sub">Nombre d’anime du classement par format.</p><div class="chart" id="ch-formats"></div></div>
     <div class="card"><h3>Origine des mangas</h3><p class="sub">Part des mangas, manhwas et manhuas parmi les plus suivis.</p><div class="chart" id="ch-origine"></div></div>
   </div>
-</div></section>
+</div></div></section>
 <footer class="blk dark"><div class="in"><p><span data-maj></span> · chiffres de marché mis à jour à chaque publication des rapports.</p>Site indépendant, sans lien avec les plateformes et les éditeurs cités. Sources : <a href="https://aja.gr.jp/english/japan-anime-data">Association of Japanese Animations</a> · <a href="https://www.sony.com/en/SonyInfo/IR/">Sony, résultats annuels</a> · <a href="https://www.sne.fr/">SNE et GfK, marché de la bande dessinée</a> · <a href="https://anilist.co/">AniList</a> · <a href="https://kitsu.io/">Kitsu</a> · <a href="https://myanimelist.net/">MyAnimeList via Jikan</a> · <a href="https://www.netflix.com/tudum/top10">Netflix Top 10</a> · <a href="https://www.wikipedia.org/">Wikipédia</a>.</div></footer>
 </main>
+<div class="foot"><p class="grey">2026 © Anime &amp; manga data</p><p class="grey hint">Défiler pour découvrir</p><button class="switch" type="button" role="switch" aria-checked="false" aria-label="Mode sombre"><i></i></button></div>
 <script src="data.js"></script>
 <script src="data/live/live.js"></script>
 <script src="assets/en.js"></script>
 <script src="assets/i18n.js"></script>
 <script src="assets/app.js"></script>
+<script src="assets/ui.js"></script>
 </body>
 </html>

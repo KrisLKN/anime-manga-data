@@ -6,9 +6,14 @@
 <title>Sources et méthode | Anime et manga en chiffres</title>
 <meta name="description" content="D’où viennent les chiffres du site, comment ils sont relevés chaque jour et quelles sont leurs limites.">
 <link rel="stylesheet" href="assets/style.css">
+<script>try{var r=document.documentElement;if(localStorage.getItem('theme')==='sombre')r.classList.add('is-dark');if(sessionStorage.getItem('vu'))r.classList.add('no-loader');}catch(e){}</script>
+<style>.no-loader .loader{display:none}</style>
+<noscript><style>.loader{display:none}</style></noscript>
 </head>
-<body>
-<header class="nav"><nav class="in" aria-label="Pages du site"><a class="brand" href="index.html">Anime &amp; manga data</a><a class="l" href="index.html">Marché</a><a class="l" href="catalogue.html">Catalogue</a><a class="l" href="cartes.html">Cartes</a><a class="l" href="classements.html">Classements</a><a class="l" href="studios.html">Studios</a><a class="l" href="sources.html" aria-current="page">Sources</a></nav></header>
+<body class="on-pink">
+<div class="loader" aria-hidden="true"><svg viewBox="0 0 68 28" fill="currentColor" aria-hidden="true"><path d="M0 28 14 0h10L10 28zM20 28 34 0h10L30 28zM40 28 54 0h14L54 28z"/></svg></div>
+<header class="nav"><div class="nav-left"><a class="brand" href="index.html" aria-label="Anime &amp; manga data, accueil"><svg viewBox="0 0 68 28" fill="currentColor" aria-hidden="true"><path d="M0 28 14 0h10L10 28zM20 28 34 0h10L30 28zM40 28 54 0h14L54 28z"/></svg><span>Anime &amp; manga data</span></a><div class="clocks" aria-hidden="true"><p class="clock"><span class="grey">Paris (FR)</span><span data-tz="Europe/Paris">--:--</span></p><p class="clock"><span class="grey">Tokyo (JP)</span><span data-tz="Asia/Tokyo">--:--</span></p></div></div><nav class="in" aria-label="Pages du site"><a class="l" href="index.html">Marché</a><a class="l" href="catalogue.html">Catalogue</a><a class="l" href="cartes.html">Cartes</a><a class="l" href="classements.html">Classements</a><a class="l" href="studios.html">Studios</a><a class="l" href="sources.html" aria-current="page">Sources</a></nav></header>
+<div class="edge edge-top" aria-hidden="true"><i></i><i></i><i></i></div><div class="edge edge-bottom" aria-hidden="true"><i></i><i></i><i></i></div>
 <main>
 <section class="blk green hero"><div class="in">
   <p class="eyebrow"><span>Méthode</span><span data-maj></span></p>
@@ -16,8 +21,8 @@
   <p class="lead">Chaque chiffre du site vient d’une source publique citée ici. Ce qui n’a pas pu être vérifié n’est pas affiché.</p>
 </div></section>
 <section class="blk cream"><div class="in">
-  <h2>Les sources</h2>
-  <div class="card scroll">
+  <header class="sh"><h2>Les sources</h2>
+  </header><div class="sc"><div class="card scroll">
     <table><thead><tr><th>Source</th><th>Ce qu’elle apporte</th><th>Fréquence</th></tr></thead><tbody>
       <tr><td><a href="https://anilist.co/">AniList</a></td><td>Catalogue des 1 500 anime et 1 500 mangas les plus suivis, utilisateurs, favoris, notes, tendance, studios, genres, classements, fiches détaillées</td><td>Chaque jour, et en direct sur les fiches</td></tr>
       <tr><td><a href="https://kitsu.io/">Kitsu</a></td><td>Nombre d’utilisateurs, comme second point de mesure</td><td>Chaque jour</td></tr>
@@ -29,32 +34,34 @@
       <tr><td><a href="https://www.wikipedia.org/">Wikipédia</a></td><td>Résumé de l’œuvre dans la langue du site</td><td>En direct sur les fiches</td></tr>
     </tbody></table>
   </div>
-</div></section>
+</div></div></section>
 <section class="blk dark"><div class="in">
-  <h2>La méthode</h2>
-  <div class="grid two">
+  <header class="sh"><h2>La méthode</h2>
+  </header><div class="sc"><div class="grid two">
     <div class="card"><h3>Relevé quotidien</h3><p>Un script relit chaque matin le catalogue et les classements sur AniList, complète avec Kitsu, puis recalcule les cartes à partir du fichier public des Top 10 de Netflix. Le site est republié automatiquement, sans intervention.</p></div>
     <div class="card"><h3>Fiches en direct</h3><p>Quand vous ouvrez une fiche, le navigateur interroge directement AniList, Wikipédia et Jikan. Les chiffres affichés sont donc ceux de l’instant, même pour une œuvre absente du catalogue quotidien.</p></div>
     <div class="card"><h3>Repérage des anime sur Netflix</h3><p>Netflix ne dit pas quels titres sont des anime. Le site les repère en comparant chaque titre classé aux titres du catalogue. Les homonymes connus, comme les adaptations en prises de vues réelles, sont écartés à la main.</p></div>
     <div class="card"><h3>Mouvements</h3><p>Le mouvement d’une œuvre dans un classement compare son rang du jour à celui du relevé précédent. Une œuvre absente la veille est marquée comme nouvelle.</p></div>
   </div>
-</div></section>
+</div></div></section>
 <section class="blk mint"><div class="in">
-  <h2>Les limites</h2>
-  <div class="grid two">
+  <header class="sh"><h2>Les limites</h2>
+  </header><div class="sc"><div class="grid two">
     <div class="card"><h3>Une audience de passionnés</h3><p>AniList, Kitsu et MyAnimeList comptent des utilisateurs inscrits, surtout anglophones. Ces chiffres mesurent l’engagement d’une communauté, pas l’audience réelle d’une œuvre à la télévision ou en streaming.</p></div>
     <div class="card"><h3>Netflix seulement</h3><p>Les cartes ne voient que Netflix. Crunchyroll, Disney+, Prime Video et les chaînes de télévision ne publient pas de classement par pays. Un anime diffusé ailleurs n’apparaît pas, même s’il est très regardé.</p></div>
     <div class="card"><h3>Pas de ventes par titre</h3><p>Les tirages et les ventes par série ne sont pas publiés de façon ouverte et régulière. Le site ne les affiche donc pas plutôt que de reprendre des chiffres invérifiables.</p></div>
     <div class="card"><h3>Chiffres provisoires</h3><p>Le marché 2025 de l’animation est une estimation provisoire de l’AJA. Le détail des ventes de mangas en France pour 2025 n’est pas encore publié : la dernière année complète est 2024.</p></div>
   </div>
   <p class="credit">Données ouvertes : les fichiers du dossier data sont lisibles dans le dépôt du projet. Affiches et images fournies par AniList.</p>
-</div></section>
+</div></div></section>
 <footer class="blk dark"><div class="in"><p><span data-maj></span> · chiffres de marché mis à jour à chaque publication des rapports.</p>Site indépendant, sans lien avec les plateformes et les éditeurs cités. Sources : <a href="https://aja.gr.jp/english/japan-anime-data">Association of Japanese Animations</a> · <a href="https://www.sony.com/en/SonyInfo/IR/">Sony, résultats annuels</a> · <a href="https://www.sne.fr/">SNE et GfK, marché de la bande dessinée</a> · <a href="https://anilist.co/">AniList</a> · <a href="https://kitsu.io/">Kitsu</a> · <a href="https://myanimelist.net/">MyAnimeList via Jikan</a> · <a href="https://www.netflix.com/tudum/top10">Netflix Top 10</a> · <a href="https://www.wikipedia.org/">Wikipédia</a>.</div></footer>
 </main>
+<div class="foot"><p class="grey">2026 © Anime &amp; manga data</p><p class="grey hint">Défiler pour découvrir</p><button class="switch" type="button" role="switch" aria-checked="false" aria-label="Mode sombre"><i></i></button></div>
 <script src="data.js"></script>
 <script src="data/live/live.js"></script>
 <script src="assets/en.js"></script>
 <script src="assets/i18n.js"></script>
 <script src="assets/app.js"></script>
+<script src="assets/ui.js"></script>
 </body>
 </html>
